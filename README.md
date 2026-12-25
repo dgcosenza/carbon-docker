@@ -52,9 +52,13 @@ A hardened, rootless, read-only-rootfs-compatible **Carbon** (`carbon.now.sh`) s
 | ngx_brotli | `53e0fb5` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
+| Uncompressed size (per arch) | `amd64: 39.3 MB, arm64: 122.8 MB` |
 | Last verified build (UTC) | `2026-12-25` |
+| Published multi-arch digest | `dgcosenza/carbon@sha256:7c9cdde1872dedd4d442651fd0adc8bbcaf1d874fc755097a8b1a93cf688d7ff` |
+| GHCR mirror | `ghcr.io/dgcosenza/carbon@sha256:7c9cdde1872dedd4d442651fd0adc8bbcaf1d874fc755097a8b1a93cf688d7ff` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/carbon@sha256:7c9cdde1872dedd4d442651fd0adc8bbcaf1d874fc755097a8b1a93cf688d7ff` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (0 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (21 upstream-unfixed) |
 <!-- versions:end -->
 
 ## Supported Tags

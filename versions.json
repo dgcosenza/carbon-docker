@@ -11,8 +11,8 @@
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "pending",
-    "arm64": "pending"
+    "amd64": "39.3",
+    "arm64": "122.8"
   },
   "signed": true,
   "slsa_provenance": true,
@@ -26,9 +26,31 @@
   "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
   "build_date": "2026-12-25",
-  "built_at_utc": "2026-12-25T00:00:00Z",
-  "image_digest": "",
-  "ghcr_digest": "",
+  "built_at_utc": "2026-12-25T00:18:28Z",
+  "image_digest": "dgcosenza/carbon@sha256:7c9cdde1872dedd4d442651fd0adc8bbcaf1d874fc755097a8b1a93cf688d7ff",
+  "ghcr_digest": "ghcr.io/dgcosenza/carbon@sha256:7c9cdde1872dedd4d442651fd0adc8bbcaf1d874fc755097a8b1a93cf688d7ff",
   "fixable_critical_high": 0,
-  "unfixed_cves": []
+  "unfixed_cves": [
+    "CVE-2025-69720",
+    "CVE-2026-119373",
+    "CVE-2026-119374",
+    "CVE-2026-119379",
+    "CVE-2026-119586",
+    "CVE-2026-12064",
+    "CVE-2026-137717",
+    "CVE-2026-144713",
+    "CVE-2026-144715",
+    "CVE-2026-146838",
+    "CVE-2026-154739",
+    "CVE-2026-154740",
+    "CVE-2026-16742",
+    "CVE-2026-54369",
+    "CVE-2026-76642",
+    "CVE-2026-78408",
+    "CVE-2026-78409",
+    "CVE-2026-78410",
+    "CVE-2026-8458",
+    "CVE-2026-91094",
+    "CVE-2026-9538"
+  ]
 }

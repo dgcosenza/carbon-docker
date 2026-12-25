@@ -7,5 +7,16 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 
 ## [4.9.10] - 2026-12-25
 
+### Automated Daily Build
+- Verified components: Carbon `4.9.10`, NGINX `1.30.9`, ngx_brotli `53e0fb5`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (21 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/carbon@sha256:7c9cdde1872dedd4d442651fd0adc8bbcaf1d874fc755097a8b1a93cf688d7ff` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
+## [4.9.10] - 2026-12-25
+
 ### Added
 - Initial hardened multi-arch (`linux/amd64`, `linux/arm64`) Debian 13 (`trixie-slim`) + source-built NGINX `1.30.9` + `ngx_brotli` static Carbon `4.9.10` image with rootless execution (`UID 101`, port `8080`), read-only rootfs compatibility, CI-verified `/healthz` healthcheck, Cosign OIDC signing, SPDX/CycloneDX SBOMs, and SLSA Build L3 provenance.
