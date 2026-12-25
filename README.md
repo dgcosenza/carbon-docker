@@ -7,6 +7,7 @@
 [![Static Security](https://github.com/dgcosenza/carbon-docker/actions/workflows/static-security.yml/badge.svg)](https://github.com/dgcosenza/carbon-docker/actions/workflows/static-security.yml)
 [![CodeQL SAST](https://github.com/dgcosenza/carbon-docker/actions/workflows/codeql.yml/badge.svg)](https://github.com/dgcosenza/carbon-docker/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dgcosenza/carbon-docker/badge)](https://scorecard.dev/viewer/?uri=github.com/dgcosenza/carbon-docker)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18706/badge)](https://www.bestpractices.dev/projects/18706)
 
 [![Trivy + Grype CVEs](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcarbon%2Fcves.json&logo=trivy&logoColor=white)](https://github.com/dgcosenza/carbon-docker/security/code-scanning)
 [![Supply Chain: Cosign + SLSA L3 + SBOM](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcarbon%2Fsupply-chain.json)](https://github.com/dgcosenza/carbon-docker/attestations)
