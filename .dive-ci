@@ -1,0 +1,7 @@
+# Efficiency gate (overall >= 95% strict).
+# highestUserWastedPercent is tuned to 0.30 because daily `apt-get -y upgrade`
+# and `debconf` metadata updates on `debian:trixie-slim` can overwrite
+# base-layer files against a compact user delta. The gate remains blocking.
+rules:
+  lowestEfficiency: 0.95
+  highestUserWastedPercent: 0.30

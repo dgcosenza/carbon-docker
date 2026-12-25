@@ -1,0 +1,34 @@
+{
+  "image": "dgcosenza/carbon",
+  "upstream_name": "carbon-app/carbon",
+  "upstream_license": "MIT",
+  "packaging_license": "MIT",
+  "upstream_version": "4.9.10",
+  "upstream_commit": "3e9efcc506bdccb6d3834f66f30f8e883f80e49d",
+  "changelog_version": "4.9.10",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "sizes_mb": {
+    "amd64": "pending",
+    "arm64": "pending"
+  },
+  "signed": true,
+  "slsa_provenance": true,
+  "components": {
+    "Carbon": "4.9.10",
+    "NGINX": "1.30.9",
+    "ngx_brotli": "53e0fb5",
+    "Base OS": "Debian 13.8 (trixie-slim)"
+  },
+  "base_image": "debian:trixie-slim",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
+  "debian_version": "13.8",
+  "build_date": "2026-12-25",
+  "built_at_utc": "2026-12-25T00:00:00Z",
+  "image_digest": "",
+  "ghcr_digest": "",
+  "fixable_critical_high": 0,
+  "unfixed_cves": []
+}

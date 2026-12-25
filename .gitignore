@@ -1,0 +1,12 @@
+.ci-in/
+.ci-meta/
+.rel/
+.DS_Store
+arch-meta-*.json
+cve-diff*.json
+grype-report-*.txt
+sbom-*.json
+trivy-report-*
+trivy-results-*.sarif
+upstream-changes.md
+versions-new.json

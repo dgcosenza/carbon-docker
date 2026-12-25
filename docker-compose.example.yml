@@ -1,0 +1,16 @@
+services:
+  carbon:
+    image: dgcosenza/carbon:latest
+    container_name: carbon
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp/nginx:uid=101,gid=101
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      TZ: "Etc/UTC"

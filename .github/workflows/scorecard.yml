@@ -1,0 +1,21 @@
+name: OpenSSF Scorecard
+
+on:
+  branch_protection_rule:
+  schedule:
+    - cron: '41 6 * * 1'
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  analysis:
+    name: Scorecard analysis
+    permissions:
+      security-events: write
+      id-token: write
+      contents: read
+      actions: read
+    uses: dgcosenza/dgcosenza.github.io/.github/workflows/reusable-scorecard.yml@d668e429980a99489de47b3caf2a7e79217e6d92 # v1.0.0
