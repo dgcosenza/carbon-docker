@@ -10,3 +10,5 @@ trivy-report-*
 trivy-results-*.sarif
 upstream-changes.md
 versions-new.json
+__pycache__/
+*.pyc
