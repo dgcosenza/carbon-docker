@@ -54,10 +54,10 @@ A hardened, rootless, read-only-rootfs-compatible **Carbon** (`carbon.now.sh`) s
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 39.3 MB, arm64: 122.8 MB` |
-| Last verified build (UTC) | `2026-12-25` |
-| Published multi-arch digest | `dgcosenza/carbon@sha256:f128063cd0d8e0ddc9e4f744e5112a244e27a48729df5a9a2f9d7ee6475385ec` |
-| GHCR mirror | `ghcr.io/dgcosenza/carbon@sha256:f128063cd0d8e0ddc9e4f744e5112a244e27a48729df5a9a2f9d7ee6475385ec` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/carbon@sha256:f128063cd0d8e0ddc9e4f744e5112a244e27a48729df5a9a2f9d7ee6475385ec` |
+| Last verified build (UTC) | `2026-12-26` |
+| Published multi-arch digest | `dgcosenza/carbon@sha256:45e94707d106957889e64e68343487fb437f9be77dca6b82a5b395c7269ba264` |
+| GHCR mirror | `ghcr.io/dgcosenza/carbon@sha256:45e94707d106957889e64e68343487fb437f9be77dca6b82a5b395c7269ba264` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/carbon@sha256:45e94707d106957889e64e68343487fb437f9be77dca6b82a5b395c7269ba264` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (21 upstream-unfixed) |
 <!-- versions:end -->
