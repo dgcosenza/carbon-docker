@@ -32,6 +32,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (DevOps, Git & Tooling):** Self-hosted Carbon web app for generating clean, syntax-highlighted source code screenshots for documentation, talks, blogs, and social posts.
+
 A hardened, rootless, read-only-rootfs-compatible **Carbon** (`carbon.now.sh`) source-code image generator built as a 100% static web bundle from official upstream source and served by source-built **NGINX + `ngx_brotli`** on **Debian 13 (`trixie-slim`)** (zero Node.js in runtime), maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/carbon`](https://hub.docker.com/r/dgcosenza/carbon)
